@@ -1,0 +1,6 @@
+{
+  "name": "Koperasi Desa Merah Putih Cipageran",
+  "description": "Website resmi Koperasi Desa Merah Putih Desa Cipageran Cimahi Utara - Media profil, informasi potensi desa, katalog produk UMKM & pertanian, promo, artikel, dan galeri kegiatan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
